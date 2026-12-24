@@ -1,0 +1,39 @@
+
+==================== PASTE FROM HERE ====================
+MATLAB 26.1.0.3312084 (R2026a) Update 4
+Preset: hpsweep | per-beat normalisation: none
+Model for ALL variants: baseline (empirical prior, leaf 1) | prior=empirical, leaf=1, trees=100 | seeds=3 | bootstrap=2000 patient resamples
+DS1 records: 22 | DS2 records: 22 | classes scored in macro-F1: N,S,V,F (Q has only ~7 beats)
+
+---- Peak source: groundtruth ----
+variant    acc%   macroF1 [95% CI]         S sens  S prec  S F1   V F1   missed  false
+none       92.18   0.453 [0.382, 0.528]     2.5    40.4  0.047  0.788       0      0
+hp005      90.29   0.429 [0.354, 0.512]     2.8    41.4  0.052  0.699       0      0
+hp010      90.59   0.431 [0.352, 0.520]     2.8    41.7  0.053  0.711       0      0
+hp025      90.17   0.423 [0.347, 0.515]     2.7    47.5  0.050  0.690       0      0
+hp050      89.10   0.417 [0.337, 0.508]     2.4    31.7  0.044  0.681       0      0
+
+---- Paired difference vs 'none' (patient bootstrap; 'yes' = 95% CI excludes 0) ----
+        <strong>source</strong>          <strong>variant</strong>       <strong>metric</strong>       <strong>mean_diff_vs_none</strong>      <strong>ci_lo</strong>         <strong>ci_hi</strong>       <strong>ci_excludes_zero</strong>
+    <strong>_______________</strong>    <strong>_________</strong>    <strong>___________</strong>    <strong>_________________</strong>    <strong>_________</strong>    <strong>___________</strong>    <strong>________________</strong>
+
+    {'groundtruth'}    {'hp005'}    {'macroF1'}        -0.022119        -0.041635     0.00079342        {'no' }     
+    {'groundtruth'}    {'hp005'}    {'S_F1'   }        0.0044574        -0.011915       0.025269        {'no' }     
+    {'groundtruth'}    {'hp005'}    {'V_F1'   }        -0.080583         -0.13599     -0.0047203        {'yes'}     
+    {'groundtruth'}    {'hp010'}    {'macroF1'}        -0.019175        -0.037646      0.0029941        {'no' }     
+    {'groundtruth'}    {'hp010'}    {'S_F1'   }        0.0060366        -0.008348       0.023917        {'no' }     
+    {'groundtruth'}    {'hp010'}    {'V_F1'   }        -0.066083         -0.11802      0.0079346        {'no' }     
+    {'groundtruth'}    {'hp025'}    {'macroF1'}        -0.026257        -0.043773    -0.00012887        {'yes'}     
+    {'groundtruth'}    {'hp025'}    {'S_F1'   }        0.0050469        -0.013867       0.039932        {'no' }     
+    {'groundtruth'}    {'hp025'}    {'V_F1'   }        -0.088383         -0.14024     -0.0019475        {'yes'}     
+    {'groundtruth'}    {'hp050'}    {'macroF1'}        -0.032639        -0.059304      0.0017341        {'no' }     
+    {'groundtruth'}    {'hp050'}    {'S_F1'   }       -0.0062674        -0.058186       0.034355        {'no' }     
+    {'groundtruth'}    {'hp050'}    {'V_F1'   }         -0.09237         -0.16007      0.0098125        {'no' }     
+
+Detector on DS2 (detected source): true beats / missed / false detections / median peak offset (samples)
+
+Sanity: DS1/DS2 overlap = 0 (asserted), NaN in features = 0 (asserted).
+Reference: your friend's ground-truth, raw-signal results were baseline 91.48% acc / macro-F1 0.447 and
+tuned 88.50% / 0.460. The groundtruth/none row should be close to the one matching the model above.
+Total time: 23.4 min
+===================== PASTE TO HERE =====================
