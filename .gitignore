@@ -1,1 +1,11 @@
+# Local data cache
 data/processed/
+
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB / Simulink cache
+slprj/
+*.slxc
