@@ -121,8 +121,10 @@ for m = 1:nM
     % sorted bar chart
     labels = arrayfun(@(f) short_name(f, half_window), ord(1:top_n), 'UniformOutput', false);
     fig1 = figure('Name', sprintf('Top features - model %d', m));
+    theme(fig1, 'light');
     bar(imp(ord(1:top_n)));
     xticks(1:top_n); xticklabels(labels); xtickangle(60);
+    set(gca, 'TickLabelInterpreter', 'none');   % keep '_' as a normal underscore
     ylabel('OOB permutation importance');
     title(sprintf('Top %d features: %s', top_n, models(m).name), 'Interpreter', 'none');
     xlabel('m+k = morphology sample k samples after the R-peak (m-k = before)');
@@ -131,6 +133,7 @@ for m = 1:nM
 
     % importance along the beat, with mean N and V beats overlaid
     fig2 = figure('Name', sprintf('Importance vs time - model %d', m));
+    theme(fig2, 'light');
     yyaxis left;
     plot(t_ms, mean_N, 'LineWidth', 1.5); hold on;
     plot(t_ms, mean_V, 'LineWidth', 1.5);
