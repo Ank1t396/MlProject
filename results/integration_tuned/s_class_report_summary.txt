@@ -1,12 +1,8 @@
-[Warning: The resource 'results\integration_tuned\s_class_report_summary.txt' is currently in use.] 
-[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('s_class_report', 'C:\Users\Maitreya\Desktop\coding\MlProject\src\track_b_ml\s_class_report.m', 16)" style="font-weight:bold">s_class_report</a> (<a href="matlab: opentoline('C:\Users\Maitreya\Desktop\coding\MlProject\src\track_b_ml\s_class_report.m',16,0)">line 16</a>)] 
-
-==================== PASTE FROM HERE ====================
 S-Class & Patient-Level Detailed Report (integration_tuned)
 
 --- A) Per Variant Metrics (Accuracy, Macro-F1, S-class & V-class) -------
-      <strong>variant</strong>       <strong>acc_pct</strong>    <strong>macroF1</strong>    <strong>S_sens_pct</strong>    <strong>S_ppv_pct</strong>     <strong>S_F1</strong>       <strong>V_F1</strong>  
-    <strong>____________</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>__________</strong>    <strong>_________</strong>    <strong>_______</strong>    <strong>_______</strong>
+      variant       acc_pct    macroF1    S_sens_pct    S_ppv_pct     S_F1       V_F1  
+    ____________    _______    _______    __________    _________    _______    _______
 
     {'none'    }    88.777     0.46707      8.2789       22.393      0.12022    0.79051
     {'bandpass'}     82.92     0.41886      13.381       22.238      0.16684    0.60317
@@ -79,5 +75,3 @@ Concentration Analysis:
   Top 1 patient holds 75.2 % of all true S beats.
   Top 3 patients hold 89.6 % of all true S beats.
   Note: Counts are exact for the evaluated seed (seed 1).
-
-===================== PASTE TO HERE =====================
