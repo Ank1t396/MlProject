@@ -64,5 +64,5 @@ The dates below are the commit dates in the Git history. A commit date shows whe
 ## Open points
 
 - In the main run the unfiltered macro-F1 was 0.457, and in the high-pass sweep it was 0.453. The training matrices were verified to be identical. The cause of the difference is unknown, so differences of about 0.01 should not be interpreted.
-- Records 201 (in DS1) and 202 (in DS2) come from the same person. The report still describes the split as strictly across patients, which is not fully correct.
+- Records 201 (in DS1) and 202 (in DS2) come from the same person. The report and slides first described the split as fully across patients; this was corrected on 28 Dec.
 - The citations in the literature survey have not been checked. In the report, the Pan-Tompkins, Breiman and Goldberger references have not been checked.
