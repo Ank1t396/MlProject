@@ -132,3 +132,7 @@ This project uses the **MIT-BIH Arrhythmia Database** from **PhysioNet**, availa
 
 - G. B. Moody and R. G. Mark, "The impact of the MIT-BIH Arrhythmia Database," IEEE Engineering in Medicine and Biology Magazine, 20(3):45-50, 2001.
 - A. L. Goldberger et al., "PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals," Circulation, 101(23):e215-e220, 2000.
+
+## Licence
+
+Our own code and documents are under the MIT License (see `LICENSE`). It does not cover the MIT-BIH data or files made from it, including the `results/` folder (except the hardware specification document).
