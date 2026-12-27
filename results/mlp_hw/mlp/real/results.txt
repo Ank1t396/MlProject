@@ -1,0 +1,99 @@
+
+PASTE FROM HERE
+run_mlp | MODE=real | seeds [1 2 3] | cv_seed 100 | boot_seed 12345 | iter_limit 300 | 23.8 min
+Q rows excluded from training and scores. Late RR fusion: SKIPPED (no Deep Learning Toolbox).
+set1: rows train 50969 test 49661 | RR cap 2 (p99.9 1.803) | RR values capped train 78 test 238
+set2: rows train 50969 test 49661 | RR cap 2 (p99.9 1.646) | RR values capped train 53 test 119
+set3: rows train 50969 test 49661 | RR cap 2 (p99.9 1.646) | RR values capped train 53 test 119
+     <strong>set</strong>       <strong>weighting</strong>     <strong>layers</strong>    <strong>acc_pct</strong>    <strong>macroF1</strong>    <strong>params</strong>    <strong>folding_agree_pct</strong>
+    <strong>______</strong>    <strong>___________</strong>    <strong>______</strong>    <strong>_______</strong>    <strong>_______</strong>    <strong>______</strong>    <strong>_________________</strong>
+
+    "set1"    "empirical"     "8"      89.211     0.48271     1516            100       
+    "set1"    "balanced"      "8"      69.721     0.38624     1516            100       
+    "set2"    "empirical"     "8"      91.436     0.47661      548            100       
+    "set2"    "balanced"      "8"      80.159     0.48665      548            100       
+    "set3"    "empirical"     "32"     90.945      0.4675     2372            100       
+    "set3"    "balanced"      "16"      74.72     0.43379     1188            100       
+
+     <strong>set</strong>       <strong>weighting</strong>     <strong>class</strong>    <strong>sens_pct</strong>    <strong>precision_pct</strong>       <strong>F1</strong>   
+    <strong>______</strong>    <strong>___________</strong>    <strong>_____</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>________</strong>
+
+    "set1"    "empirical"     "N"       93.08        95.964         0.94497
+    "set1"    "empirical"     "S"      9.8765        22.205         0.13643
+    "set1"    "empirical"     "V"      89.365        63.709         0.74187
+    "set1"    "empirical"     "F"      22.337        7.1244         0.10756
+    "set1"    "balanced"      "N"      71.006        96.898         0.81951
+    "set1"    "balanced"      "S"      19.263        11.275         0.14176
+    "set1"    "balanced"      "V"      85.327        40.701         0.55101
+    "set1"    "balanced"      "F"      32.646        1.7216        0.032693
+    "set2"    "empirical"     "N"      95.883        95.706         0.95792
+    "set2"    "empirical"     "S"      6.8991        35.239         0.11491
+    "set2"    "empirical"     "V"      88.899        73.755          0.8046
+    "set2"    "empirical"     "F"      5.6701        1.9516        0.029012
+    "set2"    "balanced"      "N"      81.672        97.634          0.8894
+    "set2"    "balanced"      "S"      35.657        23.636         0.28314
+    "set2"    "balanced"      "V"       92.43         64.09         0.75357
+    "set2"    "balanced"      "F"      16.581        1.0913        0.020459
+    "set3"    "empirical"     "N"      95.095         95.56         0.95325
+    "set3"    "empirical"     "S"      6.6267         48.09         0.11627
+    "set3"    "empirical"     "V"       92.41        65.767         0.76748
+    "set3"    "empirical"     "F"       4.811        2.5403        0.032984
+    "set3"    "balanced"      "N"      75.688        97.607         0.85215
+    "set3"    "balanced"      "S"      32.462         20.53         0.24381
+    "set3"    "balanced"      "V"      92.617        46.319         0.61698
+    "set3"    "balanced"      "F"      15.893        1.2003        0.022203
+
+                  <strong>comparison</strong>                    <strong>metric</strong>       <strong>mean_diff</strong>       <strong>ci_lo</strong>        <strong>ci_hi</strong>       <strong>clear</strong>
+    <strong>______________________________________</strong>    <strong>___________</strong>    <strong>__________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>_____</strong>
+
+    "set2 - set1 (empirical)"                 {'macroF1'}    0.00055283     -0.07179      0.066523    false
+    "set2 - set1 (empirical)"                 {'S_F1'   }    -0.0075584     -0.11629       0.10282    false
+    "set2 - set1 (empirical)"                 {'V_F1'   }      0.058123    -0.099211       0.21777    false
+    "set3 - set2 (empirical)"                 {'macroF1'}    -0.0099215    -0.052388       0.03402    false
+    "set3 - set2 (empirical)"                 {'S_F1'   }    -0.0074024     -0.12804      0.060922    false
+    "set3 - set2 (empirical)"                 {'V_F1'   }     -0.027866     -0.15779       0.13105    false
+    "set2 - set1 (balanced)"                  {'macroF1'}        0.0911     0.018775       0.15684    true 
+    "set2 - set1 (balanced)"                  {'S_F1'   }       0.12106    -0.043773       0.25345    false
+    "set2 - set1 (balanced)"                  {'V_F1'   }       0.18602      0.02759       0.36285    true 
+    "set3 - set2 (balanced)"                  {'macroF1'}      -0.04842    -0.099687    -0.0071938    true 
+    "set3 - set2 (balanced)"                  {'S_F1'   }     -0.026289    -0.099265      0.035802    false
+    "set3 - set2 (balanced)"                  {'V_F1'   }      -0.12767     -0.23805     -0.031467    true 
+    "MLP set1 empirical - rf_baseline.mat"    {'macroF1'}      0.018112    -0.041547      0.077405    false
+    "MLP set1 empirical - rf_baseline.mat"    {'S_F1'   }      0.075685    -0.054686       0.22233    false
+    "MLP set1 empirical - rf_baseline.mat"    {'V_F1'   }     -0.055013     -0.19442       0.02024    false
+    "MLP set1 balanced - rf_baseline.mat"     {'macroF1'}     -0.072387     -0.15939    0.00080702    false
+    "MLP set1 balanced - rf_baseline.mat"     {'S_F1'   }      0.070234    -0.085668       0.18678    false
+    "MLP set1 balanced - rf_baseline.mat"     {'V_F1'   }      -0.23379     -0.52257     0.0045574    false
+    "MLP set2 empirical - rf_baseline.mat"    {'macroF1'}      0.018665    -0.033627      0.062252    false
+    "MLP set2 empirical - rf_baseline.mat"    {'S_F1'   }      0.068127     0.017479       0.12757    true 
+    "MLP set2 empirical - rf_baseline.mat"    {'V_F1'   }       0.00311     -0.19709       0.19296    false
+    "MLP set2 balanced - rf_baseline.mat"     {'macroF1'}      0.018713    -0.060917      0.085666    false
+    "MLP set2 balanced - rf_baseline.mat"     {'S_F1'   }       0.19129    -0.053275       0.35812    false
+    "MLP set2 balanced - rf_baseline.mat"     {'V_F1'   }      -0.04777     -0.29563       0.19228    false
+    "MLP set3 empirical - rf_baseline.mat"    {'macroF1'}     0.0087434    -0.026477      0.033982    false
+    "MLP set3 empirical - rf_baseline.mat"    {'S_F1'   }      0.060724     -0.01343       0.10554    false
+    "MLP set3 empirical - rf_baseline.mat"    {'V_F1'   }     -0.024756     -0.17563      0.083437    false
+    "MLP set3 balanced - rf_baseline.mat"     {'macroF1'}     -0.029707     -0.11668       0.03872    false
+    "MLP set3 balanced - rf_baseline.mat"     {'S_F1'   }         0.165    -0.077571       0.32667    false
+    "MLP set3 balanced - rf_baseline.mat"     {'V_F1'   }      -0.17544      -0.4324      0.017065    false
+    "MLP set1 empirical - rf_tuned.mat"       {'macroF1'}     0.0066907    -0.062245      0.083269    false
+    "MLP set1 empirical - rf_tuned.mat"       {'S_F1'   }     0.0079754    -0.093808      0.084753    false
+    "MLP set1 empirical - rf_tuned.mat"       {'V_F1'   }     -0.049509      -0.2016       0.10109    false
+    "MLP set1 balanced - rf_tuned.mat"        {'macroF1'}     -0.083809     -0.15672     -0.021954    true 
+    "MLP set1 balanced - rf_tuned.mat"        {'S_F1'   }     0.0025245     -0.18157      0.099882    false
+    "MLP set1 balanced - rf_tuned.mat"        {'V_F1'   }      -0.22828     -0.39648     -0.063024    true 
+    "MLP set2 empirical - rf_tuned.mat"       {'macroF1'}     0.0072436    -0.033045      0.047764    false
+    "MLP set2 empirical - rf_tuned.mat"       {'S_F1'   }    0.00041693     -0.11667      0.098603    false
+    "MLP set2 empirical - rf_tuned.mat"       {'V_F1'   }     0.0086143    -0.093927      0.097949    false
+    "MLP set2 balanced - rf_tuned.mat"        {'macroF1'}     0.0072917    -0.053914      0.060617    false
+    "MLP set2 balanced - rf_tuned.mat"        {'S_F1'   }       0.12358     -0.13281       0.32691    false
+    "MLP set2 balanced - rf_tuned.mat"        {'V_F1'   }     -0.042266     -0.16042      0.057725    false
+    "MLP set3 empirical - rf_tuned.mat"       {'macroF1'}     -0.002678    -0.061356      0.044488    false
+    "MLP set3 empirical - rf_tuned.mat"       {'S_F1'   }    -0.0069854      -0.2141       0.12626    false
+    "MLP set3 empirical - rf_tuned.mat"       {'V_F1'   }     -0.019252    -0.096248      0.083953    false
+    "MLP set3 balanced - rf_tuned.mat"        {'macroF1'}     -0.041128     -0.11597      0.021796    false
+    "MLP set3 balanced - rf_tuned.mat"        {'S_F1'   }      0.097293     -0.16136       0.29101    false
+    "MLP set3 balanced - rf_tuned.mat"        {'V_F1'   }      -0.16993     -0.29388     -0.065259    true 
+
+Paired MLP vs Random Forest rows are in compare.csv.
+PASTE TO HERE

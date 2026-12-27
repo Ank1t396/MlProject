@@ -9,3 +9,13 @@ data/processed/
 # MATLAB / Simulink cache
 slprj/
 *.slxc
+# mlp_hw: large, fake-data or temporary files
+results/mlp_hw/**/*.mat
+results/mlp_hw/**/*.log
+results/mlp_hw/mock_features/
+results/mlp_hw/export/mock/
+results/mlp_hw/mlp/mock/
+results/mlp_hw/**/jitter_mock.csv
+results/mlp_hw/**/compare_old.csv
+results/mlp_hw/**/compare_before_qfix.csv
+src/*.zip

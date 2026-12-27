@@ -1,0 +1,9 @@
+diary on
+
+f_rr = fullfile(pwd, 'src', 'mlp_hw', 'report_rr_outliers.m');
+src_rr = char(fileread(f_rr));
+src_rr = regexprep(src_rr, '(?m)^\s*clear\s*;.*$', '');
+src_rr = regexprep(src_rr, '(?m)^\s*clc\s*;.*$', '');
+eval(src_rr);
+
+diary off
