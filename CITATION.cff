@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these details. Please also cite the MIT-BIH Arrhythmia Database and PhysioNet (see README.md)."
+title: "Effect of ECG Denoising on Heartbeat Classification: A Comparative Study on the MIT-BIH Arrhythmia Database"
+type: software
+authors:
+  - family-names: "Gaikwad"
+    given-names: "Ankit Navnath"
+  - family-names: "Chitnis"
+    given-names: "Maitreya"
+repository-code: "https://github.com/Ank1t396/MlProject"
